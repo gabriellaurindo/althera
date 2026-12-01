@@ -6,6 +6,8 @@ and generates the GitHub Release, CurseForge and Discord notes from it.
 
 ## [Unreleased]
 
+## [4.4.0] - 2026-11-30 - Spells and Academy (feature)
+
 ### Added
 - **Player spells (work in progress)**: players can now learn and cast spells. Fire Bolt (20 mana), Lightning Strike
   (25) and Frost Shard (20) are the first ones; the other branches of the spell tree are `?` placeholders for now.
