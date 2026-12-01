@@ -105,7 +105,8 @@ and generates the GitHub Release, CurseForge and Discord notes from it.
   in `data/<namespace>/spell_node/*.json` (`spell`, `parent`, `x`, `y`, `branch`, `element`, `tier`, `name`).
   See the new wiki pages "Spells" and "Creating Custom Spells" (the spell fields moved there from "Nobles").
 - `/althera_spell info | reset | progress <node> <value> | train <node> | untrain <node> | cast <node> [player]`
-  and `/althera_spell equip <slot> <node>` / `unequip <slot>` (cheats) to inspect, set and test spells.
+  and `/althera_spell equip <slot> <node>` / `unequip <slot>` / `discover <node>` / `forget <node>` (cheats) to
+  inspect, set and test spells.
 
 - **Noble Magic Academy** (work in progress): a new dimension, a floating island in the sky with the school of magic
   (a hall, a library, Fire, Lightning and Ice classrooms and a training yard). It is a safe place: no monsters, no
@@ -128,6 +129,8 @@ and generates the GitHub Release, CurseForge and Discord notes from it.
     random one for a few books. Teachers are data-driven too (`data/<namespace>/academy_teacher/`).
   - New players start in the academy the first time they join (server config `academy.spawnInAcademy`, on by
     default; turn it off for modpacks with their own starting map).
+  - `/althera_academy tp | return | invite | uninvite [player]` and `/althera_academy rebuild`, `/althera_quest
+    complete <quest> [player]` and `/althera_quest reset [player]` (cheats).
 
 ### Changed
 - Your Hero now joins the fight when you hit a creature with a spell (or any ranged damage), as it does for melee hits.
